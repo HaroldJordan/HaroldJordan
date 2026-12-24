@@ -12,6 +12,9 @@ If you're uhm interest to see my arts.
 [Strawpage2](https://ang3lcakeart.straw.page/)   
 [Tumblr](https://www.tumblr.com/blog/angelc3ke)
 
+age of 16-17 and ok bye.
+
+archer 
 
 ![image_alt](https://github.com/metaleaterr/metaleaterr/blob/4d4082f1cca119e035dd80fd18f28f5e1f6d71df/Green%20lantern%20and%20green%20arrow.jpeg)
 
